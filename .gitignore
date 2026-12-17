@@ -1,0 +1,15 @@
+# Virtual environments
+env/
+website/env/
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Dataset
+model/laptop_price.csv
+
+# Python cache
+__pycache__/
+*.pyc
